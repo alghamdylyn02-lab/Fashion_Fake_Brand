@@ -1,0 +1,19 @@
+<div class="container">
+        <h1>We'd Love To Hear From You!</h1>
+        <form>
+            <label for="FullName">Name: </label>
+            <input type="text" placeholder="Enter Your Name">
+        </form>
+        <form>
+            <label for="YourAge">Age: </label>
+            <input type="number" placeholder="Enter Your Age">
+        </form>
+        <form>
+            <label for="YourBirthDate">Enter Your BirthDate: </label>
+            <input type="date">
+        </form>
+        <form>
+            <label for="YourEmail">Email: </label>
+            <input type="email" placeholder="Example@gmail.com">
+        </form>
+    </div>
